@@ -4,3 +4,4 @@ def summarize(commits):
         "authors": sorted({c.get("author") for c in commits}),
     }
 
+
