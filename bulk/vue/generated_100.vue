@@ -1,0 +1,100 @@
+<template>
+  <section>
+    <h2>Generated Vue Fixture</h2>
+    <p>vue-generated-line-1</p>
+    <p>vue-generated-line-2</p>
+    <p>vue-generated-line-3</p>
+    <p>vue-generated-line-4</p>
+    <p>vue-generated-line-5</p>
+    <p>vue-generated-line-6</p>
+    <p>vue-generated-line-7</p>
+    <p>vue-generated-line-8</p>
+    <p>vue-generated-line-9</p>
+    <p>vue-generated-line-10</p>
+    <p>vue-generated-line-11</p>
+    <p>vue-generated-line-12</p>
+    <p>vue-generated-line-13</p>
+    <p>vue-generated-line-14</p>
+    <p>vue-generated-line-15</p>
+    <p>vue-generated-line-16</p>
+    <p>vue-generated-line-17</p>
+    <p>vue-generated-line-18</p>
+    <p>vue-generated-line-19</p>
+    <p>vue-generated-line-20</p>
+    <p>vue-generated-line-21</p>
+    <p>vue-generated-line-22</p>
+    <p>vue-generated-line-23</p>
+    <p>vue-generated-line-24</p>
+    <p>vue-generated-line-25</p>
+    <p>vue-generated-line-26</p>
+    <p>vue-generated-line-27</p>
+    <p>vue-generated-line-28</p>
+    <p>vue-generated-line-29</p>
+    <p>vue-generated-line-30</p>
+    <p>vue-generated-line-31</p>
+    <p>vue-generated-line-32</p>
+    <p>vue-generated-line-33</p>
+    <p>vue-generated-line-34</p>
+    <p>vue-generated-line-35</p>
+    <p>vue-generated-line-36</p>
+    <p>vue-generated-line-37</p>
+    <p>vue-generated-line-38</p>
+    <p>vue-generated-line-39</p>
+    <p>vue-generated-line-40</p>
+    <p>vue-generated-line-41</p>
+    <p>vue-generated-line-42</p>
+    <p>vue-generated-line-43</p>
+    <p>vue-generated-line-44</p>
+    <p>vue-generated-line-45</p>
+    <p>vue-generated-line-46</p>
+    <p>vue-generated-line-47</p>
+  </section>
+</template>
+
+<script>
+export default {
+  name: 'GeneratedFixture',
+  data() {
+    return {
+      values: [
+        'vue-script-line-1',
+        'vue-script-line-2',
+        'vue-script-line-3',
+        'vue-script-line-4',
+        'vue-script-line-5',
+        'vue-script-line-6',
+        'vue-script-line-7',
+        'vue-script-line-8',
+        'vue-script-line-9',
+        'vue-script-line-10',
+        'vue-script-line-11',
+        'vue-script-line-12',
+        'vue-script-line-13',
+        'vue-script-line-14',
+        'vue-script-line-15',
+        'vue-script-line-16',
+        'vue-script-line-17',
+        'vue-script-line-18',
+        'vue-script-line-19',
+        'vue-script-line-20',
+        'vue-script-line-21',
+        'vue-script-line-22',
+        'vue-script-line-23',
+        'vue-script-line-24',
+        'vue-script-line-25',
+        'vue-script-line-26',
+        'vue-script-line-27',
+        'vue-script-line-28',
+        'vue-script-line-29',
+        'vue-script-line-30',
+        'vue-script-line-31',
+        'vue-script-line-32',
+        'vue-script-line-33',
+        'vue-script-line-34',
+        'vue-script-line-35',
+        'vue-script-line-36',
+      ]
+    }
+  }
+}
+</script>
